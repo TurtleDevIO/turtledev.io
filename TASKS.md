@@ -36,6 +36,18 @@
 - [ ] Set up analytics tracking (Google Analytics/Plausible)
 - [ ] Configure proper cache headers in deployment settings
 
+### SEO Cleanup (moved here from fastsaas-workspace, Dec 2026)
+
+Low priority: turtledev.io sends FastSvelte only 1 to 3 visitors a month now. About an hour.
+
+- [ ] **Heavy images:** `lenovo-ideapad.jpg` 557 KB, `zsh-powerlevel10k-terminal.png` 321 KB,
+      `sony-vaio-2026-09.JPG` 108 KB. Compress or convert to WebP (they hurt post LCP).
+- [ ] **Homepage self-canonical** is missing (sub-pages have one).
+- [ ] **Homepage title** says "Turtle Dev" (with a space), "TurtleDev" everywhere else. Pick one.
+- [ ] **`www` robots.txt** (Cloudflare-managed) blocks AI crawlers (GPTBot, ClaudeBot) and has
+      no sitemap line; the apex robots.txt is clean. Fix it in Cloudflare.
+- [ ] **`www` redirect:** confirm it's a permanent redirect (308/301), not a 307. Also in Cloudflare.
+
 ## Template Repository Setup
 
 ### Centralize Configuration
